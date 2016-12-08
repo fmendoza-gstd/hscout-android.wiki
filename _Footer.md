@@ -1,2 +1,2 @@
-**A GlobalSTD Original Production**
+**A GlobalSTD Original Production**  
 Tech Blog | Twitter @GlobalSTD | Jobs
