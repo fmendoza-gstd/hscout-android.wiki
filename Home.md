@@ -54,8 +54,10 @@ Description
         }
     }
 }
+```
+
 #### Error Response
-`{'code': 20}`
+{"code": 20}
 
 # Get List Mail
 Description
