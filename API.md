@@ -1,9 +1,7 @@
-# Get Conversations
-Write a Markdown file that describes your REST API -- with some light conventions (see "Conventions" below) to structure to your 
-doc file. E.g.:
-
 # Get Login
 Description
+Write a Markdown file that describes your REST API -- with some light conventions (see "Conventions" below) to structure to your 
+doc file. E.g.:
 
 #### URL
 `GET /login`
