@@ -3,9 +3,9 @@
 Obtiene lista de conversaciones.
 
 ```json
-    {
-       'example': ''
-    }
+{
+   'example': ''
+}
 ```
 * **URL**
 
