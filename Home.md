@@ -66,7 +66,6 @@ Description
     int idMailBox
 
 #### Success Response
-#### Success Response
 ```json
 {
         "mail":{
