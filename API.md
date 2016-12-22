@@ -1,7 +1,4 @@
 # Get Login
-Description
-Write a Markdown file that describes your REST API -- with some light conventions (see "Conventions" below) to structure to your 
-doc file. E.g.:
 
 #### URL
 `GET /login`
@@ -31,12 +28,6 @@ doc file. E.g.:
         </tr>
     </tbody>
 </table>
-
-#### Data Params
---If making a post request, what should the body payload look like? URL Params rules apply here too.--
-
-#### Success Response
---What should the status code be on success and is there any returned data? This is useful when people need to to know what their callbacks should expect--
 
 ```json
 {
@@ -83,17 +74,9 @@ doc file. E.g.:
 #### Error Response
 `{'code': 20}`
 
-#### Sample Call
---Just a sample call to your endpoint in a runnable format ($.ajax call or a curl request) - this makes life easier and more predictable.--
-
-#### Notes
---This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here.--
 
 
 # Get List Mail
-Description
-Write a Markdown file that describes your REST API -- with some light conventions (see "Conventions" below) to structure to your 
-doc file. E.g.:
 
 #### URL
 `GET /listMails`
@@ -116,12 +99,6 @@ doc file. E.g.:
         </tr>
     </tbody>
 </table>
-
-#### Data Params
---If making a post request, what should the body payload look like? URL Params rules apply here too.--
-
-#### Success Response
---What should the status code be on success and is there any returned data? This is useful when people need to to know what their callbacks should expect--
 
 #### Success Response
 ```json
@@ -201,17 +178,8 @@ doc file. E.g.:
 #### Error Response
 `{'code': 20}`
 
-#### Sample Call
---Just a sample call to your endpoint in a runnable format ($.ajax call or a curl request) - this makes life easier and more predictable.--
-
-#### Notes
---This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here.--
-
 
 # Get List Conversation
-Description
-Write a Markdown file that describes your REST API -- with some light conventions (see "Conventions" below) to structure to your 
-doc file. E.g.:
 
 #### URL
 `GET /listConversation`
@@ -234,12 +202,6 @@ doc file. E.g.:
         </tr>
     </tbody>
 </table>
-
-#### Data Params
---If making a post request, what should the body payload look like? URL Params rules apply here too.--
-
-#### Success Response
---What should the status code be on success and is there any returned data? This is useful when people need to to know what their callbacks should expect--
 
 ```json
 {
@@ -274,9 +236,3 @@ doc file. E.g.:
 
 #### Error Response
 `{'code': 20}`
-
-#### Sample Call
---Just a sample call to your endpoint in a runnable format ($.ajax call or a curl request) - this makes life easier and more predictable.--
-
-#### Notes
---This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here.--
