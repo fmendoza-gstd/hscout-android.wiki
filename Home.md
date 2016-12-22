@@ -1,7 +1,5 @@
 Welcome to the hscout-android wiki!
 
-
-
 # Get Login
 Description
 
@@ -147,37 +145,49 @@ Description
 {"success": "fails"}
 
 
-List Conversation
-get list Conversation
-Request
-	int idMails
-* 		"listConversations":{
-    * 		"conversation":{
-        * 		"id":37,
-        * 		"user":{
-            * 		"id":"3",
-            * 		"name":"Gabriel",
-            * 		"lastName":"Vazquez",
-            * 		"email":"agvazquez@hotmail.com"
-        * 		},
-        * 		"date":"Jul 19",
-        * 		"time":"13:40pm",
-        * 		"message":"nfkdvdnvdnmdmndlddnfdkfh fhdcbdmcdc"
-    * 		},
-    * 		"conversation":{
-        * 		"id":37,
-        * 		"user":{
-            * 		"id":"4",
-            * 		"name":"Robert",
-            * 		"lastName":"Gaitan",
-            * 		"email":"rGaitan@hotmail.com"
-        * 		},
-        * 		"date":"Jul 29",
-        * 		"time":"19:40pm",
-        * 		"message":"nfkdvdnvdnmdmndlddnfdkfh fhdcbdmcdc"
-    * 		}
-* 		}
-}
+# Get List Conversation
+Description
 
+#### URL
+`GET /listConversation`
+
+#### URL Params
+    String idMails
+
+
+#### Success Response
+```json
+{
+    "listConversations":{
+        "conversation":{
+            "id":37,
+            "user":{
+                "id":"3",
+                "name":"Gabriel",
+                "lastName":"Vazquez",
+                "email":"agvazquez@hotmail.com"
+            },
+            "date":"Jul 19",
+            "time":"13:40pm",
+            "message":"nfkdvdnvdnmdmndlddnfdkfh fhdcbdmcdc"
+        },
+    	"conversation":{
+            "id":37,
+            "user":{
+                "id":"4",
+                "name":"Robert",
+                "lastName":"Gaitan",
+                "email":"rGaitan@hotmail.com"
+            },
+            "date":"Jul 29",
+            "time":"19:40pm",
+            "message":"nfkdvdnvdnmdmndlddnfdkfh fhdcbdmcdc"
+        }
+    }
+}
+```
+
+#### Error Response
+{"success": "fails"}
 
 
