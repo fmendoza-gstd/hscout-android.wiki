@@ -19,7 +19,14 @@ Description
     </thead>
     <tbody>
         <tr>
-            <td><code>filter</code></td>
+            <td><code>email</code></td>
+            <td><code>string</code></td>
+                <td>Indicates which sorts of issues to return. Can be one of:<br>* <code>assigned</code>: Issues assigned to you<br>* <code>created</code>: Issues created by you<br>* <code>mentioned</code>: Issues mentioning you<br>* <code>subscribed</code>: Issues you're subscribed to updates for<br>* <code>all</code>: All issues the authenticated user can see, regardless of participation or creation<br> Default: <code>assigned</code>
+                </td>
+        </tr>
+
+<tr>
+            <td><code>password</code></td>
             <td><code>string</code></td>
                 <td>Indicates which sorts of issues to return. Can be one of:<br>* <code>assigned</code>: Issues assigned to you<br>* <code>created</code>: Issues created by you<br>* <code>mentioned</code>: Issues mentioning you<br>* <code>subscribed</code>: Issues you're subscribed to updates for<br>* <code>all</code>: All issues the authenticated user can see, regardless of participation or creation<br> Default: <code>assigned</code>
                 </td>
@@ -35,9 +42,43 @@ Description
 
 ```json
 {
-    'street': 'address',
-    'street2': 'address',
-    'city': 'new york'
+    "id":1,
+    "name":"Jorge",
+    "lastname":"Romero",
+    "email":"jorgerome@gmail.com",
+    "img":"images/profile.jpg",
+    "listMailBoxes":{
+        "mailBox":{
+            "id":1,
+            "title":"Desarrollo",
+            "user":{
+                "id":3,
+                "name":"Gabriel",
+                "lastName":"Vazquez",
+                "email":"agvazquez@hotmail.com"
+            }
+        },
+        "mailBox":{
+            "id":2,
+            "title":"Ventas",
+            "user":{
+                "id":"4",
+            	"name":"Robert",
+                "lastName":"Gaitan",
+            	"email":"rGaitan@hotmail.com"
+            }
+        },
+        "mailBox":{
+            "id":5,
+            "title":"Planeacion",
+            "user":{
+                "id":5,
+                "name":"Miguel",
+                "lastName":"Piña",
+            	"email":"piña@hotmail.com"
+            }
+        }
+    }
 }
 ```
 
