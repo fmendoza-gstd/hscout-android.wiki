@@ -34,11 +34,11 @@ Obtiene lista de conversaciones.
 
   * **Code:** 200 <br />
     **Content:** <br />
-    ```json
-    {
-       'example': ''
-    }
-    ```
+```json
+{
+   'example': ''
+}
+```
  
 * **Error Response**
 
