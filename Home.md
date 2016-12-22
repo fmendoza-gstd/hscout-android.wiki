@@ -152,7 +152,7 @@ Description
 `GET /listConversation`
 
 #### URL Params
-    String idMails
+    String idMail
 
 
 #### Success Response
