@@ -25,7 +25,7 @@ doc file. E.g.:
 </table>
 
 ### Data Params
-<If making a post request, what should the body payload look like? URL Params rules apply here too.>
+--If making a post request, what should the body payload look like? URL Params rules apply here too.--
 
 ### Success Response
 <What should the status code be on success and is there any returned data? This is useful when people need to to know what their callbacks should expect!>
