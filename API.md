@@ -5,7 +5,7 @@ doc file. E.g.:
 ### URL
 `GET /conversations`
 
-## URL Params
+### URL Params
 <table>
     <thead> 
         <tr>
@@ -24,10 +24,10 @@ doc file. E.g.:
     </tbody>
 </table>
 
-## Data Params
+### Data Params
 <If making a post request, what should the body payload look like? URL Params rules apply here too.>
 
-## Success Response
+### Success Response
 <What should the status code be on success and is there any returned data? This is useful when people need to to know what their callbacks should expect!>
 
 ```json
@@ -38,11 +38,11 @@ doc file. E.g.:
 }
 ```
 
-## Error Response
+### Error Response
 `{'code': 20}`
 
-## Sample Call
+### Sample Call
 <Just a sample call to your endpoint in a runnable format ($.ajax call or a curl request) - this makes life easier and more predictable.>
 
-## Notes
+### Notes
 <This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here.>
