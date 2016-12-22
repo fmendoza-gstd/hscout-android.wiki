@@ -2,11 +2,6 @@
 
 Obtiene lista de conversaciones.
 
-```json
-{
-   'example': ''
-}
-```
 * **URL**
 
   <_The URL Structure (path only, no root url)_>
