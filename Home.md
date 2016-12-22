@@ -1,50 +1,58 @@
 Welcome to the hscout-android wiki!
 
 
-Login
-get service/login
 
-Request
-	String email
-	String password
+# Get Login
+Description
 
-* 		"id":1,
-* 		"name":"Jorge",
-* 		"lastname":"Romero",
-* 		"email":"jorgerome@gmail.com",
-* 		"img":"images/profile.jpg",
-* 		"listMailBoxes":{
-    * 		"mailBox":{
-        * 		"id":1,
-        * 		"title":"Desarrollo",
-        * 		"user":{
-            * 		"id":3,
-            * 		"name":"Gabriel",
-            * 		"lastName":"Vazquez",
-            * 		"email":"agvazquez@hotmail.com"
-        * 		}
-    * 		},
-    * 		"mailBox":{
-        * 		"id":2,
-        * 		"title":"Ventas",
-        * 		"user":{
-            * 		"id":"4",
-            * 		"name":"Robert",
-            * 		"lastName":"Gaitan",
-            * 		"email":"rGaitan@hotmail.com"
-        * 		}
-    * 		},
-    * 		"mailBox":{
-        * 		"id":5,
-        * 		"title":"Planeacion",
-        * 		"user":{
-            * 		"id":5,
-            * 		"name":"Miguel",
-            * 		"lastName":"Piña",
-            * 		"email":"piña@hotmail.com"
-        * 		}
-    * 		}
-* 		}
+#### URL
+`GET /login`
+
+#### URL Params
+    String email
+    String password
+
+
+#### Success Response
+```json
+{
+    "id":1,
+    "name":"Jorge",
+    "lastname":"Romero",
+    "email":"jorgerome@gmail.com",
+    "img":"images/profile.jpg",
+    "listMailBoxes":{
+        "mailBox":{
+            "id":1,
+            "title":"Desarrollo",
+            "user":{
+                "id":3,
+                "name":"Gabriel",
+                "lastName":"Vazquez",
+                "email":"agvazquez@hotmail.com"
+            }
+        },
+        "mailBox":{
+            "id":2,
+            "title":"Ventas",
+            "user":{
+                "id":"4",
+            	"name":"Robert",
+                "lastName":"Gaitan",
+            	"email":"rGaitan@hotmail.com"
+            }
+        },
+        "mailBox":{
+            "id":5,
+            "title":"Planeacion",
+            "user":{
+                "id":5,
+                "name":"Miguel",
+                "lastName":"Piña",
+            	"email":"piña@hotmail.com"
+            }
+        }
+    }
 }
 
 
