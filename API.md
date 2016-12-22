@@ -1,61 +1,48 @@
-# **List Conversations**
+# Get Conversations
+Write a Markdown file that describes your REST API -- with some light conventions (see "Conventions" below) to structure to your 
+doc file. E.g.:
 
-Obtiene lista de conversaciones.
+## URL
+`GET /conversations`
 
-* **URL**
+## URL Params
+<table>
+    <thead> 
+        <tr>
+            <th>Name</th>
+            <th>Type</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>filter</code></td>
+            <td><code>string</code></td>
+                <td>Indicates which sorts of issues to return. Can be one of:<br>* <code>assigned</code>: Issues assigned to you<br>* <code>created</code>: Issues created by you<br>* <code>mentioned</code>: Issues mentioning you<br>* <code>subscribed</code>: Issues you're subscribed to updates for<br>* <code>all</code>: All issues the authenticated user can see, regardless of participation or creation<br> Default: <code>assigned</code>
+                </td>
+        </tr>
+    </tbody>
+</table>
 
-  <_The URL Structure (path only, no root url)_>
+## Data Params
+<If making a post request, what should the body payload look like? URL Params rules apply here too.>
 
-* **Method**
-  
-  <_The request type_>
+## Success Response
+<What should the status code be on success and is there any returned data? This is useful when people need to to know what their callbacks should expect!>
 
-  `GET` | `POST` | `DELETE` | `PUT`
-  
-*  **URL Params**
+```json
+{
+    'street': 'address',
+    'street2': 'address',
+    'city': 'new york'
+}
+```
 
-   <_If URL params exist, specify them in accordance with name mentioned in URL section. Separate into optional and required. Document data constraints._> 
+## Error Response
+`{'code': 20}`
 
-   * **Required:**
- 
-     `id=[integer]`
+## Sample Call
+<Just a sample call to your endpoint in a runnable format ($.ajax call or a curl request) - this makes life easier and more predictable.>
 
-   * **Optional:**
- 
-     `photo_id=[alphanumeric]`
-
-* **Data Params**
-
-  <_If making a post request, what should the body payload look like? URL Params rules apply here too._>
-
-* **Success Response**
-  
-  <_What should the status code be on success and is there any returned data? This is useful when people need to to know what their callbacks should expect!_>
-
-  * **Code:** 200 <br />
-    **Content:** <br />
-   ```json
-   {
-      'example': ''
-   }
-   ```
- 
-* **Error Response**
-
-  <_Most endpoints will have many ways they can fail. From unauthorized access, to wrongful parameters etc. All of those should be liste d here. It might seem repetitive, but it helps prevent assumptions from being made where they should be._>
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "Log in" }`
-
-  OR
-
-  * **Code:** 422 UNPROCESSABLE ENTRY <br />
-    **Content:** `{ error : "Email Invalid" }`
-
-* **Sample Call**
-
-  <_Just a sample call to your endpoint in a runnable format ($.ajax call or a curl request) - this makes life easier and more predictable._> 
-
-* **Notes**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
+## Notes
+<This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here.>
