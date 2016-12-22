@@ -56,81 +56,87 @@ Description
 }
 
 
+# Get List Mail
+Description
 
-List Main
-get service/listMails
-Request
-	int idMailBox
+#### URL
+`GET /listMails`
 
-* 		"listMail":{
-    * 		"mail":{
-        * 		"user":{
-            * 		"id":"3",
-            * 		"name":"Gabriel",
-            * 		"lastName":"Vazquez",
-            * 		"email":"agvazquez@hotmail.com"
-        * 		},
-        * 		"subject":"Problemas con conexion",
-        * 		"date":"Jul 19",
-        * 		"time":"13:40pm",
-        * 		"listTags":{
-            * 		"tag":{
-                * 		"id":"1",
-                * 		"name":"Follow",
-                * 		"color":"#0047D6"
-            * 		},
-            * 		"tag":{
-                * 		"id":"2",
-                * 		"name":"Error",
-                * 		"color":"#8847D6"
-            * 		}
-        * 		},
-        * 		"statusAssigned":{
-            * 		"id":"1",
-            * 		"type":"Unassigned"
-        * 		},
-        * 		"statusConversation":{
-            * 		"id":"3",
-            * 		"type":"Closed"
-        * 		}
-    * 		},
-    * 		"mail":{
-        * 		"user":{
-            * 		"id":"4",
-            * 		"name":"Robert",
-            * 		"lastName":"Gaitan",
-            * 		"email":"rGaitan@hotmail.com"
-        * 		},
-        * 		"subject":"Detalles con contrato",
-        * 		"date":"Jul 16",
-        * 		"time":"16:34pm",
-        * 		"listTags":{
-            * 		"tag":{
-                * 		"id":"1",
-                * 		"name":"Follow",
-                * 		"color":"#0047D6"
-            * 		},
-            * 		"tag":{
-                * 		"id":"2",
-                * 		"name":"Details",
-                * 		"color":"#8847D6"
-            * 		},
-            * 		"tag":{
-                * 		"id":"3",
-                * 		"name":"Sale",
-                * 		"color":"#F1F1F1"
-            * 		}
-        * 		},
-        * 		"statusAssigned":{
-            * 		"id":"1",
-            * 		"type":"Unassigned"
-        * 		},
-        * 		"statusConversation":{
-            * 		"id":"3",
-            * 		"type":"Closed"
-        * 		}
-    * 		}
-* 		}
+#### URL Params
+    int idMailBox
+
+#### Success Response
+```json
+{
+    "listMail":{
+        "mail":{
+            "user":{
+                "id":"3",
+                "name":"Gabriel",
+            	"lastName":"Vazquez",
+                "email":"agvazquez@hotmail.com"
+            },
+            "subject":"Problemas con conexion",
+            "date":"Jul 19",
+            "time":"13:40pm",
+            "listTags":{
+                "tag":{
+                    "id":"1",
+                    "name":"Follow",
+                    "color":"#0047D6"
+                },
+            	"tag":{
+                    "id":"2",
+                    "name":"Error",
+                    "color":"#8847D6"
+                }
+            },
+            "statusAssigned":{
+                "id":"1",
+                "type":"Unassigned"
+            },
+            "statusConversation":{
+                "id":"3",
+                "type":"Closed"
+            }
+        },
+        "mail":{
+            "user":{
+                "id":"4",
+                "name":"Robert",
+                "lastName":"Gaitan",
+            	"email":"rGaitan@hotmail.com"
+            },
+            "subject":"Detalles con contrato",
+            "date":"Jul 16",
+            "time":"16:34pm",
+            "listTags":{
+                "tag":{
+                    "id":"1",
+                    "name":"Follow",
+                    "color":"#0047D6"
+                },
+                "tag":{
+                    "id":"2",
+                    "name":"Details",
+                    "color":"#8847D6"
+                },
+                "tag":{
+                    "id":"3",
+                    "name":"Sale",
+                    "color":"#F1F1F1"
+                }
+            },
+            "statusAssigned":{
+                "id":"1",
+                "type":"Unassigned"
+            },
+            "statusConversation":{
+                "id":"3",
+                "type":"Closed"
+            }
+        }
+    }
 }
 
 List Conversation
