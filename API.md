@@ -2,16 +2,18 @@
 Write a Markdown file that describes your REST API -- with some light conventions (see "Conventions" below) to structure to your 
 doc file. E.g.:
 
+# Get Login
+Description
+
 #### URL
-`GET /conversations`
+`GET /login`
 
 #### URL Params
 <table>
     <thead> 
         <tr>
-            <th>Name</th>
-            <th>Type</th>
-            <th>Description</th>
+            <th>Email</th>
+            <th>Password</th>
         </tr>
     </thead>
     <tbody>
