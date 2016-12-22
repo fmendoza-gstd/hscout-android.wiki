@@ -36,6 +36,39 @@
     "lastname":"Romero",
     "email":"jorgerome@gmail.com",
     "img":"images/profile.jpg",
+}
+```
+
+#### Error Response
+`{'code': 20}`
+
+
+# Get MailBoxs
+
+#### URL
+`GET /mailboxs`
+
+#### URL Params
+<table>
+   <thead> 
+        <tr>
+            <th>Name</th>
+            <th>Type</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>idUser</code></td>
+            <td><code>int</code></td>
+                <td>Indicates which sorts of issues to return. Can be one of:<br>* <code>assigned</code>: Issues assigned to you<br>* <code>created</code>: Issues created by you<br>* <code>mentioned</code>: Issues mentioning you<br>* <code>subscribed</code>: Issues you're subscribed to updates for<br>* <code>all</code>: All issues the authenticated user can see, regardless of participation or creation<br> Default: <code>assigned</code>
+                </td>
+        </tr>
+    </tbody>
+</table>
+
+```json
+{
     "listMailBoxes":{
         "mailBox":{
             "id":1,
@@ -73,6 +106,8 @@
 
 #### Error Response
 `{'code': 20}`
+
+
 
 
 
