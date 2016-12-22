@@ -10,10 +10,11 @@ Description
 
 #### URL Params
 <table>
-    <thead> 
+   <thead> 
         <tr>
-            <th>Email</th>
-            <th>Password</th>
+            <th>Name</th>
+            <th>Type</th>
+            <th>Description</th>
         </tr>
     </thead>
     <tbody>
