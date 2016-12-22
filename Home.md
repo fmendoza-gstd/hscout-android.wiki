@@ -66,9 +66,9 @@ Description
     int idMailBox
 
 #### Success Response
+#### Success Response
 ```json
 {
-    "listMail":{
         "mail":{
             "user":{
                 "id":"3",
@@ -136,8 +136,8 @@ Description
                 "type":"Closed"
             }
         }
-    }
-}}
+    
+}
 
 List Conversation
 get list Conversation
