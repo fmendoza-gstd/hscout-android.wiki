@@ -71,6 +71,7 @@ Description
 #### Success Response
 ```json
 {
+   "listMails":{
         "mail":{
             "user":{
                 "id":"3",
@@ -138,8 +139,13 @@ Description
                 "type":"Closed"
             }
         }
-    
+    }
 }
+```
+
+#### Error Response
+{"success": "fails"}
+
 
 List Conversation
 get list Conversation
