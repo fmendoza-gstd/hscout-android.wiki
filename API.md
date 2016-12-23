@@ -69,36 +69,34 @@
 
 ```json
 {
-    "listMailBoxes":{
-        "mailBox":{
-            "id":1,
-            "title":"Desarrollo",
-            "user":{
-                "id":3,
-                "name":"Gabriel",
-                "lastName":"Vazquez",
-                "email":"agvazquez@hotmail.com"
-            }
-        },
-        "mailBox":{
-            "id":2,
-            "title":"Ventas",
+    {
+        "id":1,
+        "title":"Desarrollo",
+        "user":{
+            "id":3,
+            "name":"Gabriel",
+            "lastName":"Vazquez",
+            "email":"agvazquez@hotmail.com"
+        }
+    },
+    {
+        "id":2,
+        "title":"Ventas",
             "user":{
                 "id":"4",
             	"name":"Robert",
                 "lastName":"Gaitan",
             	"email":"rGaitan@hotmail.com"
             }
-        },
-        "mailBox":{
+    },
+    {
+        "id":5,
+        "title":"Planeacion",
+        "user":{
             "id":5,
-            "title":"Planeacion",
-            "user":{
-                "id":5,
-                "name":"Miguel",
-                "lastName":"Piña",
-            	"email":"piña@hotmail.com"
-            }
+            "name":"Miguel",
+            "lastName":"Piña",
+            "email":"piña@hotmail.com"
         }
     }
 }
