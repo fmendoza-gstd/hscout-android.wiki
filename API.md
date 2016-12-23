@@ -242,7 +242,7 @@
         <tr>
             <td><code>idMail</code></td>
             <td><code>int</code></td>
-  Indicates the  auto incremental primary key of the mails, as well to deploy them in different arrangements.
+          <td> Indicates the  auto incremental primary key of the mails, as well to deploy them in different arrangements.
                 </td>
         </tr>
     </tbody>
