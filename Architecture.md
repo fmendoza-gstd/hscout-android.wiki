@@ -1,6 +1,7 @@
 # **A Template for Documenting Software and Firmware Architectures**
 * Michael A. Ogush, Derek Coleman, Dorothea Beringer
 * Hewlett-Packard Product Generation Solutions
+
 ## **Contact**
 * mike_ogush@hp.com
 * derek_coleman@hp.com
