@@ -203,8 +203,12 @@
 ```
 
 #### Error Response
-`{'code': 20}`
-
+`{
+    'status': 'error',
+    'code': 12,
+    'name': 'Unknown_Subaccount',
+    'message': 'No subaccount exists with the id customer-123'
+}`
 
 # Get List Conversation
 
