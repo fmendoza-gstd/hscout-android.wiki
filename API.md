@@ -22,8 +22,7 @@
 <tr>
             <td><code>password</code></td>
             <td><code>string</code></td>
-                <td>Indicates which sorts of issues to return. Can be one of:<br>* <code>assigned</code>: Issues assigned to you<br>* <code>created</code>: Issues created by you<br>* <code>mentioned</code>: Issues mentioning you<br>* <code>subscribed</code>: Issues you're subscribed to updates for<br>* <code>all</code>: All issues the authenticated user can see, regardless of participation or creation<br> Default: <code>assigned</code>
-                </td>
+                <td>The keywords to access account.
         </tr>
     </tbody>
 </table>
@@ -62,7 +61,7 @@
         <tr>
             <td><code>idUser</code></td>
             <td><code>int</code></td>
-                <td>Indicates which sorts of issues to return. Can be one of:<br>* <code>assigned</code>: Issues assigned to you<br>* <code>created</code>: Issues created by you<br>* <code>mentioned</code>: Issues mentioning you<br>* <code>subscribed</code>: Issues you're subscribed to updates for<br>* <code>all</code>: All issues the authenticated user can see, regardless of participation or creation<br> Default: <code>assigned</code>
+                <td>Indicates which sorts of issues to return. Can be one of:<br>* <code> Unassigned</code>: Issues unassigned to you<br>* <code>Assigned</code>:Issues assigned to you<br>* <code> Mine</code>: Issues created by you<br>* <code>Closed</code>: Issues closed by you<br>* <code>Spam</code>: Issues precaution<br>
                 </td>
         </tr>
     </tbody>
