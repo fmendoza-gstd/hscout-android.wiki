@@ -1,6 +1,3 @@
 * [Home](https://github.com/fmendoza-gstd/hscout-android/wiki)
 * [Imagenes de referencia](https://github.com/fmendoza-gstd/hscout-android/wiki/imagenes-de-referencia)
 * [API](https://github.com/fmendoza-gstd/hscout-android/wiki/API)
-* [Architecture](https://github.com/fmendoza-gstd/hscout-android/wiki/API)
-   * [Table of Content](https://github.com/fmendoza-gstd/hscout-android/wiki/API)
-   * [Overview](https://github.com/fmendoza-gstd/hscout-android/wiki/API)
