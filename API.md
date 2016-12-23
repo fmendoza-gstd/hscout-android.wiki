@@ -82,9 +82,7 @@
         "name":"Gabriel",
         "lastName":"Vazquez",
         "email":"agvazquez@hotmail.com"
-    }
-},
-{
+    },
     "id":2,
     "title":"Ventas",
     "user":{
@@ -92,9 +90,7 @@
         "name":"Robert",
         "lastName":"Gaitan",
         "email":"rGaitan@hotmail.com"
-    }
-},
-{
+    },
     "id":5,
     "title":"Planeacion",
     "user":{
