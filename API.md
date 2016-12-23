@@ -107,7 +107,14 @@
 ```
 
 #### Error Response
-`{'code': 20}`
+```json
+{
+    "status": "error",
+    "code": 12,
+    "name": "Unknown_Subaccount",
+    "message": "No subaccount exists with the id 'customer-123'"
+}
+```
 
 
 
@@ -209,12 +216,14 @@
 ```
 
 #### Error Response
-`{
-    'status': 'error',
-    'code': 12,
-    'name': 'Unknown_Subaccount',
-    'message': 'No subaccount exists with the id customer-123'
-}`
+```json
+{
+    "status": "error",
+    "code": 12,
+    "name": "Unknown_Subaccount",
+    "message": "No subaccount exists with the id 'customer-123'"
+}
+```
 
 # Get List Conversation
 
@@ -272,4 +281,11 @@
 ```
 
 #### Error Response
-`{'code': 20}`
+```json
+{
+    "status": "error",
+    "code": 12,
+    "name": "Unknown_Subaccount",
+    "message": "No subaccount exists with the id 'customer-123'"
+}
+```
