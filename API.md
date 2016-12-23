@@ -28,19 +28,23 @@
 </table>
 
 ```json
-"id":1,
-"name":"Jorge",
-"lastname":"Romero",
-"email":"jorgerome@gmail.com",
-"img":"images/profile.jpg"
+{
+    "id":1,
+    "name":"Jorge",
+    "lastname":"Romero",
+    "email":"jorgerome@gmail.com",
+    "img":"images/profile.jpg"
+}
 ```
 
 #### Error Response
 ```json
-"status": "error",
-"code": 12,
-"name": "Unknown_Subaccount",
-"message": "No subaccount exists with the id 'customer-123'"
+{
+    "status": "error",
+    "code": 12,
+    "name": "Unknown_Subaccount",
+    "message": "No subaccount exists with the id 'customer-123'"
+}
 ```
 
 # Get MailBoxs
@@ -88,7 +92,9 @@
             "name":"Robert",
             "lastName":"Gaitan",
             "email":"rGaitan@hotmail.com"
-        },
+        }
+    }
+    {
         "id":5,
         "title":"Planeacion",
         "user":{
@@ -103,14 +109,13 @@
 
 #### Error Response
 ```json
-"status": "error",
-"code": 12,
-"name": "Unknown_Subaccount",
-"message": "No subaccount exists with the id 'customer-123'"
+{
+    "status": "error",
+    "code": 12,
+    "name": "Unknown_Subaccount",
+    "message": "No subaccount exists with the id 'customer-123'"
+}
 ```
-
-
-
 
 
 # Get List Mail
