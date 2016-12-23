@@ -92,7 +92,7 @@
             "lastName":"Gaitan",
             "email":"rGaitan@hotmail.com"
         }
-    }
+    },
     {
         "id":5,
         "title":"Planeacion",
