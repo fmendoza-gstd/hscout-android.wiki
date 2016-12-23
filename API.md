@@ -105,12 +105,10 @@
 
 #### Error Response
 ```json
-{
-    "status": "error",
-    "code": 12,
-    "name": "Unknown_Subaccount",
-    "message": "No subaccount exists with the id 'customer-123'"
-}
+"status": "error",
+"code": 12,
+"name": "Unknown_Subaccount",
+"message": "No subaccount exists with the id 'customer-123'"
 ```
 
 
@@ -143,83 +141,83 @@
 
 #### Success Response
 ```json
-{
-
-    "user":{
-        "id":"3",
-        "name":"Gabriel",
-        "lastName":"Vazquez",
-        "email":"agvazquez@hotmail.com"
-    },
-    "subject":"Problemas con conexion",
-    "date":"Jul 19",
-    "time":"13:40pm",
-    "listTags":[
-        {
-            "id":"1",
-            "name":"Follow",
-            "color":"#0047D6"
-        },
-        {
-            "id":"2",
-            "name":"Error",
-            "color":"#8847D6"
-        }
-    ],
-    "statusAssigned":{
-        "id":"1",
-        "type":"Unassigned"
-    },
-    "statusConversation":{
-        "id":"3",
-        "type":"Closed"
-    },
-    "user":{
-        "id":"4",
-        "name":"Robert",
-        "lastName":"Gaitan",
-        "email":"rGaitan@hotmail.com"
-    },
-    "subject":"Detalles con contrato",
-    "date":"Jul 16",
-    "time":"16:34pm",
-    "listTags":[
-        {
-            "id":"1",
-            "name":"Follow",
-            "color":"#0047D6"
-        },
-        {
-            "id":"2",
-            "name":"Details",
-            "color":"#8847D6"
-        },
-        {
+[
+    {
+        "user":{
             "id":"3",
-            "name":"Sale",
-            "color":"#F1F1F1"
+            "name":"Gabriel",
+            "lastName":"Vazquez",
+            "email":"agvazquez@hotmail.com"
+        },
+        "subject":"Problemas con conexion",
+        "date":"Jul 19",
+        "time":"13:40pm",
+        "listTags":[
+            {
+                "id":"1",
+                "name":"Follow",
+                "color":"#0047D6"
+            },
+            {
+                "id":"2",
+                "name":"Error",
+                "color":"#8847D6"
+            }
+        ],
+        "statusAssigned":{
+            "id":"1",
+            "type":"Unassigned"
+        },
+        "statusConversation":{
+            "id":"3",
+            "type":"Closed"
         }
-    ],
-    "statusAssigned":{
-        "id":"1",
-        "type":"Unassigned"
     },
-    "statusConversation":{
-        "id":"3",
-        "type":"Closed"
+    {
+        "user":{
+            "id":"4",
+            "name":"Robert",
+            "lastName":"Gaitan",
+            "email":"rGaitan@hotmail.com"
+        },
+        "subject":"Detalles con contrato",
+        "date":"Jul 16",
+        "time":"16:34pm",
+        "listTags":[
+            {
+                "id":"1",
+                "name":"Follow",
+                "color":"#0047D6"
+            },
+            {
+                "id":"2",
+                "name":"Details",
+                "color":"#8847D6"
+            },
+            {
+                "id":"3",
+                "name":"Sale",
+                "color":"#F1F1F1"
+            }
+        ],
+        "statusAssigned":{
+            "id":"1",
+            "type":"Unassigned"
+        },
+        "statusConversation":{
+            "id":"3",
+            "type":"Closed"
+        }
     }
-
-}
+]
 ```
 
 #### Error Response
 ```json
-{
-    "status": "error",
-    "code": 12,
-    "name": "Unknown_Subaccount",
-    "message": "No subaccount exists with the id 'customer-123'"
-}
+"status": "error",
+"code": 12,
+"name": "Unknown_Subaccount",
+"message": "No subaccount exists with the id 'customer-123'"
 ```
 
 # Get List Conversation
@@ -247,8 +245,8 @@
 </table>
 
 ```json
+[
 {
-
     "id":37,
     "user":{
         "id":"3",
@@ -271,6 +269,7 @@
     "message":"nfkdvdnvdnmdmndlddnfdkfh fhdcbdmcdc"
 
 }
+]
 ```
 
 #### Error Response
