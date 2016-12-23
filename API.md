@@ -65,7 +65,7 @@
         <tr>
             <td><code>idUser</code></td>
             <td><code>int</code></td>
-                <td>Indicates which mailboxes of issues  return.Which Especially unfolding the conversation detail. 
+                <td>Indicates the auto increment primary key for user. Which give me the inbox of the respective users who sent the message.
                 </td>
         </tr>
     </tbody>
