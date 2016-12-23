@@ -65,7 +65,7 @@
         <tr>
             <td><code>idUser</code></td>
             <td><code>int</code></td>
-                <td>Indicates which sorts of issues to return. Can be one of:<br>* <code> Unassigned</code>: Issues unassigned to you<br>* <code>Assigned</code>:Issues assigned to you<br>* <code> Mine</code>: Issues created by you<br>* <code>Closed</code>: Issues closed by you<br>* <code>Spam</code>: Issues precaution<br>
+                <td>Indicates which mailboxes of issues  return.Which Especially unfolding the conversation detail. 
                 </td>
         </tr>
     </tbody>
