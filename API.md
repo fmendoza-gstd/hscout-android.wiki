@@ -69,7 +69,6 @@
 
 ```json
 {
-    {
         "id":1,
         "title":"Desarrollo",
         "user":{
