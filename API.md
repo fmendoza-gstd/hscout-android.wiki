@@ -242,11 +242,7 @@
         <tr>
             <td><code>idMail</code></td>
             <td><code>int</code></td>
-                <td>Indicates which sorts of issues to return. Can be one of:<br>* <code> Unassigned</code>: Issues unassigned to you<br>* <code>Assigned</code>:Issues assigned to you<br>* <code> Mine</code>: Issues created by you<br>* <code>Closed</code>: Issues closed by you<br>* <code>Spam</code>: Issues precaution<br>
-                </td>
-
-   <td>And valid, if the conversation status is:<br>*  <code>Active<code> <br>*<code>Pending</code> <br>*<code>Closed</code>
-  
+  Indicates the  auto incremental primary key of the mails, as well to deploy them in different arrangements.
                 </td>
         </tr>
     </tbody>
