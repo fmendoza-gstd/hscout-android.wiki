@@ -135,7 +135,7 @@
         <tr>
             <td><code>idMailBox</code></td>
             <td><code>int</code></td>
-                <td>Indicates the  auto incremental primary key of the mails, as well to deploy them in different arrangements.
+                <td>Indicates the  auto incremental primary key of the mailBoxes, as well to deploy them in different arrangements.
                 </td>
         </tr>
     </tbody>
