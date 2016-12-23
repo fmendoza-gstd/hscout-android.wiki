@@ -16,8 +16,7 @@
         <tr>
             <td><code>email</code></td>
             <td><code>string</code></td>
-                <td>Indicates which sorts of issues to return. Can be one of:<br>* <code>assigned</code>: Issues assigned to you<br>* <code>created</code>: Issues created by you<br>* <code>mentioned</code>: Issues mentioning you<br>* <code>subscribed</code>: Issues you're subscribed to updates for<br>* <code>all</code>: All issues the authenticated user can see, regardless of participation or creation<br> Default: <code>assigned</code>
-                </td>
+                <td>The keywords to login, as well as any qualifiers.
         </tr>
 
 <tr>
