@@ -134,38 +134,34 @@
 #### Success Response
 ```json
 {
-   "listMails":{
-        "mail":{
-            "user":{
-                "id":"3",
-                "name":"Gabriel",
-            	"lastName":"Vazquez",
-                "email":"agvazquez@hotmail.com"
-            },
-            "subject":"Problemas con conexion",
-            "date":"Jul 19",
-            "time":"13:40pm",
-            "listTags":{
-                "tag":{
-                    "id":"1",
-                    "name":"Follow",
-                    "color":"#0047D6"
-                },
-            	"tag":{
-                    "id":"2",
-                    "name":"Error",
-                    "color":"#8847D6"
-                }
-            },
-            "statusAssigned":{
-                "id":"1",
-                "type":"Unassigned"
-            },
-            "statusConversation":{
-                "id":"3",
-                "type":"Closed"
-            }
-        },
+    "user":{
+        "id":"3",
+        "name":"Gabriel",
+        "lastName":"Vazquez",
+        "email":"agvazquez@hotmail.com"
+    },
+    "subject":"Problemas con conexion",
+    "date":"Jul 19",
+    "time":"13:40pm",
+    "listTags":{
+        "id":"1",
+        "name":"Follow",
+        "color":"#0047D6"
+    },
+    {
+        "id":"2",
+        "name":"Error",
+        "color":"#8847D6"
+    },
+    "statusAssigned":{
+        "id":"1",
+        "type":"Unassigned"
+    },
+    "statusConversation":{
+        "id":"3",
+        "type":"Closed"
+    }
+},
         "mail":{
             "user":{
                 "id":"4",
