@@ -30,23 +30,19 @@
 </table>
 
 ```json
-{
-    "id":1,
-    "name":"Jorge",
-    "lastname":"Romero",
-    "email":"jorgerome@gmail.com",
-    "img":"images/profile.jpg",
-}
+"id":1,
+"name":"Jorge",
+"lastname":"Romero",
+"email":"jorgerome@gmail.com",
+"img":"images/profile.jpg"
 ```
 
 #### Error Response
 ```json
-{
-    "status": "error",
-    "code": 12,
-    "name": "Unknown_Subaccount",
-    "message": "No subaccount exists with the id 'customer-123'"
-}
+"status": "error",
+"code": 12,
+"name": "Unknown_Subaccount",
+"message": "No subaccount exists with the id 'customer-123'"
 ```
 
 # Get MailBoxs
@@ -74,7 +70,7 @@
 </table>
 
 ```json
-{
+[{
     "id":1,
     "title":"Desarrollo",
     "user":{
@@ -99,7 +95,7 @@
         "lastName":"Piña",
         "email":"piña@hotmail.com"
     }
-}
+}]
 ```
 
 #### Error Response
