@@ -217,10 +217,12 @@
 
 #### Error Response
 ```json
-"status": "error",
-"code": 12,
-"name": "Unknown_Subaccount",
-"message": "No subaccount exists with the id 'customer-123'"
+{
+    "status": "error",
+    "code": 12,
+    "name": "Unknown_Subaccount",
+    "message": "No subaccount exists with the id 'customer-123'"
+}
 ```
 
 # Get List Conversation
@@ -253,29 +255,30 @@
 
 ```json
 [
-{
-    "id":37,
-    "user":{
-        "id":"3",
-        "name":"Gabriel",
-        "lastName":"Vazquez",
-        "email":"agvazquez@hotmail.com"
+    {
+        "id":37,
+        "user":{
+            "id":"3",
+            "name":"Gabriel",
+            "lastName":"Vazquez",
+            "email":"agvazquez@hotmail.com"
+        },
+        "date":"Jul 19",
+        "time":"13:40pm",
+        "message":"nfkdvdnvdnmdmndlddnfdkfh fhdcbdmcdc"
     },
-    "date":"Jul 19",
-    "time":"13:40pm",
-    "message":"nfkdvdnvdnmdmndlddnfdkfh fhdcbdmcdc",
-    "id":37,
-    "user":{
-        "id":"4",
-        "name":"Robert",
-        "lastName":"Gaitan",
-        "email":"rGaitan@hotmail.com"
-    },
-    "date":"Jul 29",
-    "time":"19:40pm",
-    "message":"nfkdvdnvdnmdmndlddnfdkfh fhdcbdmcdc"
-
-}
+    {
+        "id":38,
+        "user":{
+            "id":"6",
+            "name":"Robert",
+            "lastName":"Gaitan",
+            "email":"rGaitan@hotmail.com"
+        },
+        "date":"Jul 29",
+        "time":"19:40pm",
+        "message":"nfkdvdnvdnmdmndlddnfdkfh fhdcbdmcdc"
+    }
 ]
 ```
 
