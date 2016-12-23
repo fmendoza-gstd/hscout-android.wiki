@@ -175,42 +175,40 @@
         "type":"Closed"
     }
 },
-        "mail":{
-            "user":{
-                "id":"4",
-                "name":"Robert",
-                "lastName":"Gaitan",
-            	"email":"rGaitan@hotmail.com"
-            },
-            "subject":"Detalles con contrato",
-            "date":"Jul 16",
-            "time":"16:34pm",
-            "listTags":{
-                "tag":{
-                    "id":"1",
-                    "name":"Follow",
-                    "color":"#0047D6"
-                },
-                "tag":{
-                    "id":"2",
-                    "name":"Details",
-                    "color":"#8847D6"
-                },
-                "tag":{
-                    "id":"3",
-                    "name":"Sale",
-                    "color":"#F1F1F1"
-                }
-            },
-            "statusAssigned":{
-                "id":"1",
-                "type":"Unassigned"
-            },
-            "statusConversation":{
-                "id":"3",
-                "type":"Closed"
-            }
+{
+    "user":{
+        "id":"4",
+        "name":"Robert",
+        "lastName":"Gaitan",
+        "email":"rGaitan@hotmail.com"
+    },
+    "subject":"Detalles con contrato",
+    "date":"Jul 16",
+    "time":"16:34pm",
+    "listTags":{
+        {
+            "id":"1",
+            "name":"Follow",
+            "color":"#0047D6"
+        },
+        {
+            "id":"2",
+            "name":"Details",
+            "color":"#8847D6"
+        },
+        {
+            "id":"3",
+            "name":"Sale",
+            "color":"#F1F1F1"
         }
+    },
+    "statusAssigned":{
+        "id":"1",
+        "type":"Unassigned"
+    },
+    "statusConversation":{
+        "id":"3",
+        "type":"Closed"
     }
 }
 ```
@@ -251,31 +249,29 @@
 
 ```json
 {
-    "listConversations":{
-        "conversation":{
-            "id":37,
-            "user":{
-                "id":"3",
-                "name":"Gabriel",
-                "lastName":"Vazquez",
-                "email":"agvazquez@hotmail.com"
-            },
-            "date":"Jul 19",
-            "time":"13:40pm",
-            "message":"nfkdvdnvdnmdmndlddnfdkfh fhdcbdmcdc"
+    {
+        "id":37,
+        "user":{
+            "id":"3",
+            "name":"Gabriel",
+            "lastName":"Vazquez",
+            "email":"agvazquez@hotmail.com"
         },
-    	"conversation":{
-            "id":37,
-            "user":{
-                "id":"4",
-                "name":"Robert",
-                "lastName":"Gaitan",
-                "email":"rGaitan@hotmail.com"
-            },
-            "date":"Jul 29",
-            "time":"19:40pm",
-            "message":"nfkdvdnvdnmdmndlddnfdkfh fhdcbdmcdc"
-        }
+        "date":"Jul 19",
+        "time":"13:40pm",
+        "message":"nfkdvdnvdnmdmndlddnfdkfh fhdcbdmcdc"
+    },
+    {
+        "id":37,
+        "user":{
+            "id":"4",
+            "name":"Robert",
+            "lastName":"Gaitan",
+            "email":"rGaitan@hotmail.com"
+        },
+        "date":"Jul 29",
+        "time":"19:40pm",
+        "message":"nfkdvdnvdnmdmndlddnfdkfh fhdcbdmcdc"
     }
 }
 ```
